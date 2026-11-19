@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 0c96f276a4b0bef2260202412f92fa06a0878759
+    artifacts:
+      - name: markdown_parser.wasm
+        sha256: 05415ec27989e8eba2651f7440725a865670bb3248a648c2e456b4f6d7502e9d
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

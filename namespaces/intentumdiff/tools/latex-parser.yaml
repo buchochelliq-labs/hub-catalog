@@ -1,0 +1,13 @@
+id: latex-parser
+name: LaTeX parser
+kind: parser
+summary: Lightweight LaTeX full-parse parser plugin for IntentumDiff
+tier: official
+tags:
+  - latex
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-latex-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

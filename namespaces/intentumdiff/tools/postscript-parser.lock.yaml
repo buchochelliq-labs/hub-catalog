@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: c4318554d0450a19b97a6ddae6a0596ed965df0c
+    artifacts:
+      - name: postscript_parser.wasm
+        sha256: cb28dfd5b3d076d50a88f150262531b0f7693ea3ed64b977813f8d8bc07aaab9
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

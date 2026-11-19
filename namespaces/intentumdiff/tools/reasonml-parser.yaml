@@ -1,0 +1,13 @@
+id: reasonml-parser
+name: ReasonML parser
+kind: parser
+summary: Lightweight ReasonML full-parse parser plugin for IntentumDiff
+tier: official
+tags:
+  - reasonml
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-reasonml-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

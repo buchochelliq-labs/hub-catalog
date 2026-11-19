@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 9687df99046ba44e19150738977345f6e6c70fb1
+    artifacts:
+      - name: elixir_parser.wasm
+        sha256: 4ea4738efe8d04546325d685e4c91a3abfa5a3d617755fa95f8d444cef2ebccf
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

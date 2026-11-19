@@ -1,0 +1,14 @@
+id: plsql-parser
+name: PL/SQL (Oracle) parser
+kind: parser
+summary: PL/SQL (Oracle) parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - plsql
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-plsql-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

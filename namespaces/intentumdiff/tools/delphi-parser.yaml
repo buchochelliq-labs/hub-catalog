@@ -1,0 +1,14 @@
+id: delphi-parser
+name: Delphi/Object Pascal parser
+kind: parser
+summary: Delphi/Object Pascal parser plugin for IntentumDiff (interpret-cst mode)
+tier: official
+tags:
+  - delphi
+  - interpret-cst
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-delphi-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

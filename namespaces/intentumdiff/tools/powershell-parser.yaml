@@ -1,0 +1,14 @@
+id: powershell-parser
+name: PowerShell parser
+kind: parser
+summary: PowerShell parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - powershell
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-powershell-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

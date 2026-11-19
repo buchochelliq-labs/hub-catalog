@@ -1,0 +1,14 @@
+id: cpp-parser
+name: C/C++ parser
+kind: parser
+summary: C/C++ parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - cpp
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-cpp-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

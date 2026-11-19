@@ -1,0 +1,14 @@
+id: vue-parser
+name: Vue SFC parser
+kind: parser
+summary: Vue SFC parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - vue
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-vue-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

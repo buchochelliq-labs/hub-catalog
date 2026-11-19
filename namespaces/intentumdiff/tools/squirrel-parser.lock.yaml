@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 5c24f0a01c8a160875da89eae8feac0b79a9a44e
+    artifacts:
+      - name: squirrel_parser.wasm
+        sha256: 17905c03c109d5eebed80a1222fc025086c8cce4b25658b34ab20be4eee9dee2
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

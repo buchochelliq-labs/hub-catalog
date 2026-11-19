@@ -1,0 +1,20 @@
+id: mermaid
+name: Mermaid diagrams
+kind: crate
+summary: Renders Mermaid flowcharts, sequence, state and other diagrams in the terminal, and ```mermaid fences in Markdown.
+tier: official
+tags:
+  - diagram
+  - mermaid
+  - flowchart
+  - fence
+license: MIT
+authors:
+  - rs-rich contributors
+repository: https://github.com/buchochelliq-labs/rs-rich-cli
+homepage: https://docs.rs/rs-rich-mermaid
+install: cargo add rs-rich-mermaid
+extensions:
+  rs-rich-marketplace:
+    crate:
+      name: rs-rich-mermaid

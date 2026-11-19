@@ -1,0 +1,19 @@
+id: high-contrast
+name: High-contrast theme
+kind: theme
+summary: Bright colours on black, every text colour at least 7:1 (WCAG AAA); no dim text
+tier: official
+tags:
+  - theme
+  - accessibility
+  - dark
+license: MIT
+authors:
+  - rs-rich contributors
+repository: https://github.com/buchochelliq-labs/rs-rich-cli
+homepage: https://github.com/buchochelliq-labs/rs-rich-cli/blob/main/crates/rich-cli/official/themes/high-contrast.ini
+releases:
+  repository: https://github.com/buchochelliq-labs/rs-rich-marketplace
+  tag: high-contrast-v{version}
+  assets:
+    - high-contrast-{version}.*

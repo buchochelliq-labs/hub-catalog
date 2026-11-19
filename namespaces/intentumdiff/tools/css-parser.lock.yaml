@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: c860706f3b691033c5022417e5acee7bb302d201
+    artifacts:
+      - name: css_parser.wasm
+        sha256: 014c28541deb9d9285b22dca1510f447ebb299eca2a93ecb25cad9e30785b845
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

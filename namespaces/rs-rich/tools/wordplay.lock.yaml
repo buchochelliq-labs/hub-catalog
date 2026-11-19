@@ -1,0 +1,23 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - version: 0.1.0
+    published: 2026-10-26
+    source:
+      type: git
+      ref: d26de521746b47baa479b0f7c902f2ed8909b580
+    artifacts:
+      - url: https://github.com/buchochelliq-labs/rs-rich-marketplace/releases/download/wordplay-v0.1.0/wordplay-0.1.0.wasm
+        sha256: d14fe2459f83f7b95f2861d3ea3b1c1f1ce726a9c9779001669765240cfd0452
+        size: 1950
+    requires:
+      abi: "1.0"
+    capabilities:
+      - kind: transform
+        name: rot13
+      - kind: transform
+        name: reverse
+      - kind: transform
+        name: slug
+    permissions: []
+    legacy: true

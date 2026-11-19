@@ -1,0 +1,14 @@
+id: assemblyscript-parser
+name: AssemblyScript parser
+kind: parser
+summary: AssemblyScript parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - assemblyscript
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-assemblyscript-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

@@ -1,0 +1,53 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - version: 0.2.0
+    published: 2026-10-26
+    source:
+      type: git
+      ref: d26de521746b47baa479b0f7c902f2ed8909b580
+    artifacts:
+      - url: https://github.com/buchochelliq-labs/rs-rich-marketplace/releases/download/textcase-v0.2.0/textcase-0.2.0.wasm
+        sha256: 31b870abcaf18270064d9c8aaa3e8f78b200a83b9ca847767f60c266617579e9
+        size: 1784
+    requires:
+      abi: "1.0"
+    capabilities:
+      - kind: transform
+        name: upcase
+      - kind: transform
+        name: downcase
+      - kind: fence-ansi
+        name: loud
+      - kind: transform
+        name: titlecase
+      - kind: transform
+        name: snakecase
+      - kind: transform
+        name: kebabcase
+      - kind: transform
+        name: camelcase
+    permissions:
+      - ansi-output
+    legacy: true
+  - version: 0.1.0
+    published: 2026-10-26
+    source:
+      type: git
+      ref: 124ea70593df1b0b4af65f0c1e9df1e11072ce12
+    artifacts:
+      - url: https://raw.githubusercontent.com/buchochelliq-labs/rs-rich-marketplace/main/artifacts/textcase/textcase-0.1.0.wasm
+        sha256: 76fe3c63d718de80b84f05506bad39edb480d84c719a4cc17c1b4a356be495c7
+        size: 875
+    requires:
+      abi: "1.0"
+    capabilities:
+      - kind: transform
+        name: upcase
+      - kind: transform
+        name: downcase
+      - kind: fence-ansi
+        name: loud
+    permissions:
+      - ansi-output
+    legacy: true

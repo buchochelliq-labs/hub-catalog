@@ -1,0 +1,13 @@
+id: gomod-parser
+name: go.mod parser
+kind: parser
+summary: go.mod parser plugin for IntentumDiff (tree-sitter-gomod grammar, full-parse mode)
+tier: official
+tags:
+  - gomod
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-gomod-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

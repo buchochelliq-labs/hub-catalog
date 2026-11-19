@@ -1,0 +1,14 @@
+id: squirrel-parser
+name: Squirrel parser
+kind: parser
+summary: Squirrel parser plugin for IntentumDiff (interpret-cst mode)
+tier: official
+tags:
+  - squirrel
+  - interpret-cst
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-squirrel-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

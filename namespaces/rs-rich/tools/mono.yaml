@@ -1,0 +1,19 @@
+id: mono
+name: Mono theme
+kind: theme
+summary: No colour at all, only attributes such as bold, italic and underline, for any background and colour mode
+tier: official
+tags:
+  - theme
+  - accessibility
+  - monochrome
+license: MIT
+authors:
+  - rs-rich contributors
+repository: https://github.com/buchochelliq-labs/rs-rich-cli
+homepage: https://github.com/buchochelliq-labs/rs-rich-cli/blob/main/crates/rich-cli/official/themes/mono.ini
+releases:
+  repository: https://github.com/buchochelliq-labs/rs-rich-marketplace
+  tag: mono-v{version}
+  assets:
+    - mono-{version}.*

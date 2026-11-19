@@ -1,0 +1,14 @@
+id: rust-parser
+name: Rust parser
+kind: parser
+summary: Rust parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - rust
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-rust-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

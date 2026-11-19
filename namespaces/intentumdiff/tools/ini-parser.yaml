@@ -1,0 +1,13 @@
+id: ini-parser
+name: INI parser
+kind: parser
+summary: INI parser plugin for IntentumDiff (tree-sitter-ini grammar, full-parse mode)
+tier: official
+tags:
+  - ini
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-ini-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

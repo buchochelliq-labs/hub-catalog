@@ -1,0 +1,14 @@
+id: js-ts-parser
+name: JavaScript / TypeScript parser
+kind: parser
+summary: JavaScript / TypeScript parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - ts
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-js-ts-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

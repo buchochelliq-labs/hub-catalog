@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 5895fe82e59b94494c4cf5c0a12aa8b8aa56dd80
+    artifacts:
+      - name: plsql_parser.wasm
+        sha256: 10dc73ba6e7289342b9c6cf57ff62bebbed1d979f81c7e6d60c5299168fc61f1
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

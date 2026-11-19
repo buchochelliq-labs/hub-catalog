@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: eb5ed3b309af12ed1f0481898a0194b77a6c3880
+    artifacts:
+      - name: ocaml_parser.wasm
+        sha256: 8758918b170bc289de2ee94585103eed3039c069ee36818ec7e90569e719eb6e
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

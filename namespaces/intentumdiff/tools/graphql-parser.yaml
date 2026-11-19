@@ -1,0 +1,13 @@
+id: graphql-parser
+name: GraphQL parser
+kind: parser
+summary: Lightweight GraphQL full-parse parser plugin for IntentumDiff
+tier: official
+tags:
+  - graphql
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-graphql-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

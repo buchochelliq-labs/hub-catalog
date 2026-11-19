@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: e55fbeceb6f7c36b6b3f665b0bc7eb3e10ebb351
+    artifacts:
+      - name: graphql_parser.wasm
+        sha256: 97402e30df197d6c7db07f13ddb5a281b652a5addb913f064930734863ca5eff
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

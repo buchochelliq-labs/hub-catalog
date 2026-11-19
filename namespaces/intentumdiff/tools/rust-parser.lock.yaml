@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 973ce6ecf0ceed75f083825e69672a3d2a5ede6a
+    artifacts:
+      - name: rust_parser.wasm
+        sha256: c1595c174ebb33d9186826c1763386772f992051a034bd6eb1daea7c7f331346
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

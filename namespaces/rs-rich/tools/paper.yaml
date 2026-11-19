@@ -1,0 +1,18 @@
+id: paper
+name: Paper theme
+kind: theme
+summary: A light theme in inks on warm paper, for a light terminal background
+tier: official
+tags:
+  - theme
+  - light
+license: MIT
+authors:
+  - rs-rich contributors
+repository: https://github.com/buchochelliq-labs/rs-rich-cli
+homepage: https://github.com/buchochelliq-labs/rs-rich-cli/blob/main/crates/rich-cli/official/themes/paper.ini
+releases:
+  repository: https://github.com/buchochelliq-labs/rs-rich-marketplace
+  tag: paper-v{version}
+  assets:
+    - paper-{version}.*

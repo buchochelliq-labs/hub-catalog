@@ -1,0 +1,20 @@
+id: textcase
+name: Text case
+kind: wasm-plugin
+summary: Changes the case of ASCII text (upper, lower, title, snake, kebab, camel), and draws loud fences in bold capitals
+tier: official
+tags:
+  - transform
+  - fence
+  - case
+  - example
+license: MIT
+authors:
+  - rs-rich contributors
+repository: https://github.com/buchochelliq-labs/rs-rich-cli
+homepage: https://github.com/buchochelliq-labs/rs-rich-cli/blob/main/crates/rich-plugin-api/examples/wasm/textcase.wat
+releases:
+  repository: https://github.com/buchochelliq-labs/rs-rich-marketplace
+  tag: textcase-v{version}
+  assets:
+    - textcase-{version}.*

@@ -1,0 +1,14 @@
+id: perl-parser
+name: Perl parser
+kind: parser
+summary: Perl parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - perl
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-perl-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

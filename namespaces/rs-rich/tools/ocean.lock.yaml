@@ -1,0 +1,19 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - version: 1.0.0
+    published: 2026-10-26
+    source:
+      type: git
+      ref: d26de521746b47baa479b0f7c902f2ed8909b580
+    artifacts:
+      - url: https://github.com/buchochelliq-labs/rs-rich-marketplace/releases/download/ocean-v1.0.0/ocean-1.0.0.ini
+        sha256: b6e01aa19c153b89e7d94c031bb64ff770ed34e6e0669ae23a3cbafcfa0e3582
+        size: 4538
+    requires:
+      theme_format: 1
+    capabilities:
+      - kind: theme
+        name: ocean
+    permissions: []
+    legacy: true

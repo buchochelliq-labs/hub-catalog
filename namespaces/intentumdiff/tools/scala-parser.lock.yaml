@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 48ea347470fc89db245feeeb37591a0a4e3404af
+    artifacts:
+      - name: scala_parser.wasm
+        sha256: e169a5618a3b6b4d973d57e02819bf8ff04ec7b15cddfbe19ab6293c98ced6de
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

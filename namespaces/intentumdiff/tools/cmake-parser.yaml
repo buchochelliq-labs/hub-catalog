@@ -1,0 +1,13 @@
+id: cmake-parser
+name: CMake parser
+kind: parser
+summary: CMake parser plugin for IntentumDiff (tree-sitter-cmake grammar, full-parse mode)
+tier: official
+tags:
+  - cmake
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-cmake-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

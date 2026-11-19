@@ -1,0 +1,14 @@
+id: kotlin-parser
+name: Kotlin parser
+kind: parser
+summary: Kotlin parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - kotlin
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-kotlin-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

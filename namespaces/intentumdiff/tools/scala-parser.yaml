@@ -1,0 +1,14 @@
+id: scala-parser
+name: Scala parser
+kind: parser
+summary: Scala parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - scala
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-scala-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 85d81e0ba14a2c8e70738f5ea4443e56256d240f
+    artifacts:
+      - name: php_parser.wasm
+        sha256: e92c29a65d515a00eb82180100376a2e40a7f44e6e3ce0b9818f239145d36139
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

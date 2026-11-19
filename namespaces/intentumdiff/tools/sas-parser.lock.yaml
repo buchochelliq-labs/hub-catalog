@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 4221c0a3361b6fba6d4baf40b998b30f479ae10e
+    artifacts:
+      - name: sas_parser.wasm
+        sha256: c7966bd49524ce91c5e4564db72d4fd8b9d107118a452355049551a9f24cc160
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

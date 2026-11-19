@@ -1,0 +1,14 @@
+id: postscript-parser
+name: PostScript parser
+kind: parser
+summary: PostScript parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - postscript
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-postscript-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

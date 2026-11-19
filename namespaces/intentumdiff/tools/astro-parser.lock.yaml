@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 7b8ce271bd303720a98db88d4a488a8d91754284
+    artifacts:
+      - name: astro_parser.wasm
+        sha256: 7772a613263ad4188898ea06ecbbd7eeecaef6cf7261202be0f46aa69d95f3bb
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

@@ -1,0 +1,18 @@
+id: ocean
+name: Ocean theme
+kind: theme
+summary: A dark theme in sea blues, greens and sand, for a dark terminal background
+tier: official
+tags:
+  - theme
+  - dark
+license: MIT
+authors:
+  - rs-rich contributors
+repository: https://github.com/buchochelliq-labs/rs-rich-cli
+homepage: https://github.com/buchochelliq-labs/rs-rich-cli/blob/main/crates/rich-cli/official/themes/ocean.ini
+releases:
+  repository: https://github.com/buchochelliq-labs/rs-rich-marketplace
+  tag: ocean-v{version}
+  assets:
+    - ocean-{version}.*

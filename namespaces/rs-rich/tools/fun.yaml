@@ -1,0 +1,19 @@
+id: fun
+name: Fun micro pack
+kind: micro-pack
+summary: "Fun icons: heart, star, cat, coffee, and two rows high, trophy and campfire"
+tier: official
+tags:
+  - micro
+  - icons
+  - fun
+license: MIT
+authors:
+  - rs-rich contributors
+repository: https://github.com/buchochelliq-labs/rs-rich-cli
+homepage: https://github.com/buchochelliq-labs/rs-rich-cli/tree/main/crates/rich-micro/builtin/fun
+releases:
+  repository: https://github.com/buchochelliq-labs/rs-rich-marketplace
+  tag: fun-v{version}
+  assets:
+    - fun-{version}.*

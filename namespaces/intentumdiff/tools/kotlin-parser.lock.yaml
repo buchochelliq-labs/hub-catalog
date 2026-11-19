@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: a5f940a611500cc73c0c4fab0e244fb10111be98
+    artifacts:
+      - name: kotlin_parser.wasm
+        sha256: b51551d09ca6766700b7b655cb33f16dc96f83d3b3fe05ebcbf95b1e093d9d78
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

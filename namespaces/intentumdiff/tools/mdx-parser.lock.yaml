@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 7c060e6b0be27decbf1d399287061dcc3d8c585c
+    artifacts:
+      - name: mdx_parser.wasm
+        sha256: 4292d879bacf19c355e101677bb9840417378a7e38846ea8f956452726c26933
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

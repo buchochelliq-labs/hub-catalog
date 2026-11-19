@@ -1,0 +1,14 @@
+id: databricks-parser
+name: Databricks Workflows parser
+kind: parser
+summary: Databricks Workflows parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - databricks
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-databricks-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: d8c1f041167ce46c76700c3dca0e5109cfd40219
+    artifacts:
+      - name: tsql_parser.wasm
+        sha256: 2904e246ddd4758cc8e3d66d6809620f26ecd27016bca2cd859e8d1e730f73eb
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

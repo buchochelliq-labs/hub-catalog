@@ -1,0 +1,14 @@
+id: dockerfile-parser
+name: Dockerfile parser
+kind: parser
+summary: Dockerfile parser plugin for IntentumDiff (interpret-cst mode)
+tier: official
+tags:
+  - dockerfile
+  - interpret-cst
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-dockerfile-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

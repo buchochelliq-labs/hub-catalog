@@ -1,0 +1,13 @@
+id: gitignore-parser
+name: Dedicated .gitignore / ignore-family parser
+kind: parser
+summary: Dedicated .gitignore / ignore-family full-parse parser plugin for IntentumDiff
+tier: official
+tags:
+  - gitignore
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-gitignore-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

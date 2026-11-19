@@ -1,0 +1,13 @@
+id: toml-parser
+name: TOML parser
+kind: parser
+summary: TOML parser plugin for IntentumDiff (tree-sitter-toml-ng grammar, full-parse mode)
+tier: official
+tags:
+  - toml
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-toml-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

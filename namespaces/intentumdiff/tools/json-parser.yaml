@@ -1,0 +1,14 @@
+id: json-parser
+name: JSON parser
+kind: parser
+summary: JSON parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - json
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-json-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

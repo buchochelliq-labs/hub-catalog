@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 15be2374809a13396d2e90e7b03a4c3e73faf3d2
+    artifacts:
+      - name: svelte_parser.wasm
+        sha256: b57c868589fdac8e85dfa6570c2e036a93f7bd9abd39bab8e69f56d0ffbc1716
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

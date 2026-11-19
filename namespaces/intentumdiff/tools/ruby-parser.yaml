@@ -1,0 +1,14 @@
+id: ruby-parser
+name: Ruby parser
+kind: parser
+summary: Ruby parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - ruby
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-ruby-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

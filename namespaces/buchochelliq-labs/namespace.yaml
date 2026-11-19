@@ -1,0 +1,10 @@
+id: buchochelliq-labs
+kind: organization
+name: Buchochelliq Labs
+homepage: https://buchochelliq-labs.github.io/
+repository: https://github.com/buchochelliq-labs
+owners:
+  - n1ckyb
+review_policy: maintainers
+recommends: []
+verified: true

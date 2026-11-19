@@ -1,0 +1,13 @@
+id: ocaml-parser
+name: OCaml parser
+kind: parser
+summary: Lightweight OCaml full-parse parser plugin for IntentumDiff
+tier: official
+tags:
+  - ocaml
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-ocaml-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

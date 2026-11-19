@@ -1,0 +1,14 @@
+id: swift-parser
+name: Swift parser
+kind: parser
+summary: Swift parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - swift
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-swift-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

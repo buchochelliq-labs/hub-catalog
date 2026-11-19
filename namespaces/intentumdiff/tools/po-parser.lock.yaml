@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: e1387c13dd42125104492fb9121740fcd60967d6
+    artifacts:
+      - name: po_parser.wasm
+        sha256: 092800f8e61e4b6d62ca914be56c850478913c798dece3fea02ee49be9fc970c
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

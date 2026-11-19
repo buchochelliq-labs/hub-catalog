@@ -1,0 +1,14 @@
+id: html-parser
+name: HTML parser
+kind: parser
+summary: HTML parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - html
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-html-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

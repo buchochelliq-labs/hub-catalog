@@ -1,0 +1,19 @@
+id: dev
+name: Dev micro pack
+kind: micro-pack
+summary: "Developer icons: bug, branch, terminal, package"
+tier: official
+tags:
+  - micro
+  - icons
+  - dev
+license: MIT
+authors:
+  - rs-rich contributors
+repository: https://github.com/buchochelliq-labs/rs-rich-cli
+homepage: https://github.com/buchochelliq-labs/rs-rich-cli/tree/main/crates/rich-micro/builtin/dev
+releases:
+  repository: https://github.com/buchochelliq-labs/rs-rich-marketplace
+  tag: dev-v{version}
+  assets:
+    - dev-{version}.*

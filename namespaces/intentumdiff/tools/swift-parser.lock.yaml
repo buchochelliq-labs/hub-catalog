@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: d5a3fadeb5fae7db1d9dc748f3391616824c66c9
+    artifacts:
+      - name: swift_parser.wasm
+        sha256: 19e4df40ba0f78e74cc8c70f2a94f19068c2656a576da3468a47789c977577ac
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

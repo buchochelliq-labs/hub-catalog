@@ -1,0 +1,20 @@
+id: wordplay
+name: Word play
+kind: wasm-plugin
+summary: "Word games: rot13, reversal by character cluster, and slugs"
+tier: official
+tags:
+  - transform
+  - rot13
+  - reverse
+  - slug
+license: MIT
+authors:
+  - rs-rich contributors
+repository: https://github.com/buchochelliq-labs/rs-rich-cli
+homepage: https://github.com/buchochelliq-labs/rs-rich-cli/blob/main/crates/rich-cli/official/wasm/wordplay-0.1.0.wat
+releases:
+  repository: https://github.com/buchochelliq-labs/rs-rich-marketplace
+  tag: wordplay-v{version}
+  assets:
+    - wordplay-{version}.*

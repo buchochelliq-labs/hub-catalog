@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 478a125ce0d2f1a9c798f3fe95dea952ef07d589
+    artifacts:
+      - name: cmake_parser.wasm
+        sha256: f3074dd3e4a6b0bb55f7330b156ae7d703bc633e887e27b1a8a492a868b4aa59
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true
