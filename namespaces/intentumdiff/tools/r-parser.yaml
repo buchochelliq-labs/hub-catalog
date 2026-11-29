@@ -1,0 +1,14 @@
+id: r-parser
+name: R parser
+kind: parser
+summary: R parser plugin for IntentumDiff (interpret-cst mode)
+tier: official
+tags:
+  - r
+  - interpret-cst
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-r-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

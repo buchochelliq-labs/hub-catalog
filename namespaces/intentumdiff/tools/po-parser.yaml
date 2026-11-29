@@ -1,0 +1,13 @@
+id: po-parser
+name: PO/gettext parser
+kind: parser
+summary: Lightweight PO/gettext full-parse parser plugin for IntentumDiff
+tier: official
+tags:
+  - po
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-po-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

@@ -1,0 +1,13 @@
+id: markdown-parser
+name: Markdown parser
+kind: parser
+summary: Markdown parser plugin for IntentumDiff (tree-sitter-md block grammar, full-parse mode)
+tier: official
+tags:
+  - markdown
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-markdown-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

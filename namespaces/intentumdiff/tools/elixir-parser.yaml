@@ -1,0 +1,14 @@
+id: elixir-parser
+name: Elixir parser
+kind: parser
+summary: Elixir parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - elixir
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-elixir-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

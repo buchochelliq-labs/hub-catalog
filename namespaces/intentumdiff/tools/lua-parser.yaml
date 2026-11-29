@@ -1,0 +1,14 @@
+id: lua-parser
+name: Lua parser
+kind: parser
+summary: Lua parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - lua
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-lua-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

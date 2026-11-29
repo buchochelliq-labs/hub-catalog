@@ -1,0 +1,14 @@
+id: sql-parser
+name: SQL parser
+kind: parser
+summary: SQL parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - sql
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-sql-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

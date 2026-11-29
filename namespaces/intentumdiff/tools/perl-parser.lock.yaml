@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: add4bd4d632b5b9ed09b9f3c29c42dfed4bdf5a6
+    artifacts:
+      - name: perl_parser.wasm
+        sha256: 43761c84a6d4d11efb7e17e67f6ae6b6abb0ef13acfd825037aa757bb9315987
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

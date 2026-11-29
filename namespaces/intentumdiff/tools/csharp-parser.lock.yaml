@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 89cbfa9cb213b671b11eb2496493cbd740634fec
+    artifacts:
+      - name: csharp_parser.wasm
+        sha256: e4edcbae1aae67a594ea598b455fd142d32f597ff35447bcecabcfaacbbd5db1
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

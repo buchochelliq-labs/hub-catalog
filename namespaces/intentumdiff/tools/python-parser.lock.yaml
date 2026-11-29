@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: baba9a61b6918303954d9b305187e5249e7c4271
+    artifacts:
+      - name: python_parser.wasm
+        sha256: c968d83e7638b026e4d0d0867131fff143abe3520eb34bfc8453aee458a67e08
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

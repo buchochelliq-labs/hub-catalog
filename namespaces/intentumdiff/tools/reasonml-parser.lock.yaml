@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 0c7a98b4e0fc78fbf0c42d6eed4f4f6a4d63d7ad
+    artifacts:
+      - name: reasonml_parser.wasm
+        sha256: ce435ffac08c7dfb8d0f966c07909ec36ebe9a0baef8bc37b24bebd4c8668f99
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

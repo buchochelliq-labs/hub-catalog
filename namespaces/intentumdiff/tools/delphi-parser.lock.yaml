@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 3a0a7041c24cb4f7fc914e85656180ef9d98802c
+    artifacts:
+      - name: delphi_parser.wasm
+        sha256: 091734b404007f999b82bbb438477d2c798b5035f8da3e1812f1a66e07a5d424
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

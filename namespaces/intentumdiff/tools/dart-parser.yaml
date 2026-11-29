@@ -1,0 +1,14 @@
+id: dart-parser
+name: Dart parser
+kind: parser
+summary: Dart parser plugin for IntentumDiff (interpret-cst mode)
+tier: official
+tags:
+  - dart
+  - interpret-cst
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-dart-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

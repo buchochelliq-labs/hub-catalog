@@ -1,0 +1,14 @@
+id: php-parser
+name: PHP parser
+kind: parser
+summary: PHP parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - php
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-php-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

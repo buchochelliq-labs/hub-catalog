@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: c4c080882a82c8f9a63016a04ad1b88b625adca5
+    artifacts:
+      - name: abap_parser.wasm
+        sha256: 77e6126967a6ef56efce6e0a0263a2b83ccb2949ba2b9c3efd45b1a054d37058
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

@@ -1,0 +1,14 @@
+id: xml-parser
+name: XML parser
+kind: parser
+summary: XML parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - xml
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-xml-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

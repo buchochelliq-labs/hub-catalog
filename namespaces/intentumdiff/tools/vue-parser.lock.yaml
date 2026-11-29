@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: ffa21628457ae21d38b0d4c81e5512a7a31559c0
+    artifacts:
+      - name: vue_parser.wasm
+        sha256: 9a39640832d10c178af880d747e335e0d8098b76c3c2a340895d56710b894097
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

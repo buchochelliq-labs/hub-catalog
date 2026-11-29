@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 35aa10e1288da64f27baa0b29b6e130e727c777a
+    artifacts:
+      - name: odin_parser.wasm
+        sha256: 848e071669f9d7914789729bb34bd23be2f335968ab3c1f8d96fda973496da2d
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

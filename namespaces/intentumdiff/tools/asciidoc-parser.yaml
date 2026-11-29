@@ -1,0 +1,13 @@
+id: asciidoc-parser
+name: AsciiDoc parser
+kind: parser
+summary: Lightweight AsciiDoc full-parse parser plugin for IntentumDiff
+tier: official
+tags:
+  - asciidoc
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-asciidoc-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

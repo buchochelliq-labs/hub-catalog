@@ -1,0 +1,14 @@
+id: odin-parser
+name: Odin parser
+kind: parser
+summary: Odin parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - odin
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-odin-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

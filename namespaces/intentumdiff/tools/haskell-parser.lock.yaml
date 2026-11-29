@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 0f14fe3d42e7c9f123dc72ccff68ec17d0c9ad5b
+    artifacts:
+      - name: haskell_parser.wasm
+        sha256: c24869c7d7a1c71f8fd0574107ffe88bcb816f3ba89243cf9ad20756b2c427ca
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

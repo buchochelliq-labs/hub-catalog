@@ -1,0 +1,22 @@
+id: dot
+name: DOT diagrams
+kind: crate
+summary: Draws Graphviz DOT graphs as text through rs-rich-diagram's layout, and ```dot and ```graphviz fences in Markdown.
+tier: official
+tags:
+  - diagram
+  - dot
+  - graphviz
+  - fence
+license: MIT
+authors:
+  - rs-rich contributors
+repository: https://github.com/buchochelliq-labs/rs-rich-cli
+homepage: https://docs.rs/rs-rich-diagram
+install: cargo add rs-rich-diagram --features plugin
+extensions:
+  rs-rich-marketplace:
+    crate:
+      name: rs-rich-diagram
+      features:
+        - plugin

@@ -1,0 +1,264 @@
+tags:
+  - id: abap
+    label: ABAP (SAP)
+    group: language
+  - id: accessibility
+    label: accessibility
+  - id: adf
+    label: Azure Data Factory pipeline
+    group: language
+  - id: asciidoc
+    label: AsciiDoc
+    group: language
+  - id: asm
+    label: Assembly
+    group: language
+  - id: assemblyscript
+    label: AssemblyScript
+    group: language
+  - id: astro
+    label: Astro component
+    group: language
+  - id: bash
+    label: Bash/Shell
+    group: language
+  - id: case
+    label: case
+  - id: clojure
+    label: Clojure
+    group: language
+  - id: cmake
+    label: CMake
+    group: language
+  - id: cpp
+    label: C/C++
+    group: language
+  - id: csharp
+    label: C#
+    group: language
+  - id: css
+    label: CSS
+    group: language
+  - id: dark
+    label: dark
+  - id: dart
+    label: Dart
+    group: language
+  - id: databricks
+    label: Databricks Workflows
+    group: language
+  - id: dax
+    label: DAX / Power Query M
+    group: language
+  - id: delphi
+    label: Delphi/Object Pascal
+    group: language
+  - id: dev
+    label: dev
+  - id: diagram
+    label: diagram
+  - id: dockerfile
+    label: Dockerfile
+    group: language
+  - id: dot
+    label: dot
+  - id: elixir
+    label: Elixir
+    group: language
+  - id: example
+    label: example
+  - id: fence
+    label: fence
+  - id: flowchart
+    label: flowchart
+  - id: freebasic
+    label: FreeBASIC
+    group: language
+  - id: full-parse
+    label: Full parse
+    group: mode
+  - id: fun
+    label: fun
+  - id: generic
+    label: Generic (token-level) fallback
+    group: language
+  - id: gitignore
+    label: Dedicated .gitignore / ignore-family
+    group: language
+  - id: go
+    label: Go
+    group: language
+  - id: gomod
+    label: go.mod
+    group: language
+  - id: graphql
+    label: GraphQL
+    group: language
+  - id: graphviz
+    label: graphviz
+  - id: groovy
+    label: Groovy
+    group: language
+  - id: haskell
+    label: Haskell
+    group: language
+  - id: highlighter
+    label: highlighter
+  - id: html
+    label: HTML
+    group: language
+  - id: icons
+    label: icons
+  - id: ini
+    label: INI
+    group: language
+  - id: interpret-cst
+    label: Interpret CST
+    group: mode
+  - id: java
+    label: Java
+    group: language
+  - id: json
+    label: JSON
+    group: language
+  - id: kotlin
+    label: Kotlin
+    group: language
+  - id: latex
+    label: LaTeX
+    group: language
+  - id: light
+    label: light
+  - id: lua
+    label: Lua
+    group: language
+  - id: make
+    label: Makefile
+    group: language
+  - id: markdown
+    label: Markdown
+    group: language
+  - id: mdx
+    label: MDX (Markdown + JSX)
+    group: language
+  - id: mermaid
+    label: mermaid
+  - id: micro
+    label: micro
+  - id: monochrome
+    label: monochrome
+  - id: ocaml
+    label: OCaml
+    group: language
+  - id: odin
+    label: Odin
+    group: language
+  - id: perl
+    label: Perl
+    group: language
+  - id: php
+    label: PHP
+    group: language
+  - id: plsql
+    label: PL/SQL (Oracle)
+    group: language
+  - id: po
+    label: PO/gettext
+    group: language
+  - id: postscript
+    label: PostScript
+    group: language
+  - id: powershell
+    label: PowerShell
+    group: language
+  - id: proto
+    label: Protocol Buffers
+    group: language
+  - id: puppet
+    label: Puppet
+    group: language
+  - id: python
+    label: Python
+    group: language
+  - id: qsharp
+    label: Q# (Microsoft Quantum)
+    group: language
+  - id: r
+    label: R
+    group: language
+  - id: reasonml
+    label: ReasonML
+    group: language
+  - id: reverse
+    label: reverse
+  - id: rot13
+    label: rot13
+  - id: ruby
+    label: Ruby
+    group: language
+  - id: rust
+    label: Rust
+    group: language
+  - id: sas
+    label: SAS
+    group: language
+  - id: scala
+    label: Scala
+    group: language
+  - id: scss
+    label: SCSS
+    group: language
+  - id: slug
+    label: slug
+  - id: sql
+    label: SQL
+    group: language
+  - id: squirrel
+    label: Squirrel
+    group: language
+  - id: status
+    label: status
+  - id: svelte
+    label: Svelte component
+    group: language
+  - id: swift
+    label: Swift
+    group: language
+  - id: syntax
+    label: syntax
+  - id: terraform
+    label: Terraform/HCL
+    group: language
+  - id: theme
+    label: theme
+  - id: toml
+    label: TOML
+    group: language
+  - id: transform
+    label: transform
+  - id: tree-sitter
+    label: tree-sitter
+  - id: ts
+    label: JavaScript / TypeScript
+    group: language
+  - id: tsql
+    label: T-SQL (Microsoft SQL Server)
+    group: language
+  - id: vbnet
+    label: Visual Basic .NET
+    group: language
+  - id: vue
+    label: Vue SFC
+    group: language
+  - id: wat
+    label: WebAssembly Text (WAT)
+    group: language
+  - id: xml
+    label: XML
+    group: language
+  - id: yaml
+    label: YAML
+    group: language
+  - id: zig
+    label: Zig
+    group: language

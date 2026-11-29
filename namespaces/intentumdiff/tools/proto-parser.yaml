@@ -1,0 +1,13 @@
+id: proto-parser
+name: Protocol Buffers parser
+kind: parser
+summary: Protocol Buffers parser plugin for IntentumDiff (tree-sitter-proto grammar, full-parse mode)
+tier: official
+tags:
+  - proto
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-proto-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 847d75ebba563635a534752d2bf3dffff802842a
+    artifacts:
+      - name: toml_parser.wasm
+        sha256: af1ec51b47ebb327400e2c799ff73a991b3e2dedb8bf20a86fdc089d45845876
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

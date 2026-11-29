@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: cf3f269e13dd641df87770d83b5866f2be8864e8
+    artifacts:
+      - name: adf_parser.wasm
+        sha256: d1537ca40be16a9e191290ea0579b32180d360404e305f7265889dd59e00b375
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

@@ -1,0 +1,14 @@
+id: scss-parser
+name: SCSS parser
+kind: parser
+summary: SCSS parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - scss
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-scss-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

@@ -1,0 +1,18 @@
+id: dusk
+name: Dusk theme
+kind: theme
+summary: A dark theme in violets and teals, for a dark terminal background
+tier: official
+tags:
+  - theme
+  - dark
+license: MIT
+authors:
+  - rs-rich contributors
+repository: https://github.com/buchochelliq-labs/rs-rich-cli
+homepage: https://github.com/buchochelliq-labs/rs-rich-cli/blob/main/crates/rich-cli/official/themes/dusk.ini
+releases:
+  repository: https://github.com/buchochelliq-labs/rs-rich-marketplace
+  tag: dusk-v{version}
+  assets:
+    - dusk-{version}.*

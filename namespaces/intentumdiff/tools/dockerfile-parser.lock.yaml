@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: aedc3d1ad0cd97b1fd0cdb20391b78dd8d7f5b54
+    artifacts:
+      - name: dockerfile_parser.wasm
+        sha256: 5fedc61b81c63f1953615f9501d2aa3e10dc0c3459ddfc4392ec77af01302cee
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

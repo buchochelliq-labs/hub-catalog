@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: dae4da92f4f666adc8823651d472fd744917403b
+    artifacts:
+      - name: zig_parser.wasm
+        sha256: 8520545894161d06c302558f7b0a7e3d7a3127a420c927aca5fc0f508ba125e6
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

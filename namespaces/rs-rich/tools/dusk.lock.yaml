@@ -1,0 +1,19 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - version: 1.0.0
+    published: 2026-10-26
+    source:
+      type: git
+      ref: d26de521746b47baa479b0f7c902f2ed8909b580
+    artifacts:
+      - url: https://github.com/buchochelliq-labs/rs-rich-marketplace/releases/download/dusk-v1.0.0/dusk-1.0.0.ini
+        sha256: 6c5af968c76ad7be6f5c9437109b60f4bc0dac5e0362b7ac99f35881f33cc8db
+        size: 4524
+    requires:
+      theme_format: 1
+    capabilities:
+      - kind: theme
+        name: dusk
+    permissions: []
+    legacy: true

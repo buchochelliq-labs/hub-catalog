@@ -1,0 +1,13 @@
+id: generic-parser
+name: Generic (token-level) fallback parser
+kind: parser
+summary: Generic (token-level) fallback parser plugin for IntentumDiff
+tier: official
+tags:
+  - generic
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-generic-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

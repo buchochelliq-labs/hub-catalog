@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 94b75fcba63146a0d0875613ced82809a9abe58e
+    artifacts:
+      - name: dax_parser.wasm
+        sha256: e37b975504a6ca1223057af8f26c9e05ef97514e6be7d2b343ce5847ea37806d
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

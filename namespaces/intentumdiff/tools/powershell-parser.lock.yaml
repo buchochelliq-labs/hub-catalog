@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 471e723524cebd247afad9d2d309a928ba34e98e
+    artifacts:
+      - name: powershell_parser.wasm
+        sha256: b47cff15ae39f73f753c26babb7fabb393089c3dac1dc1d1ef43d1aba49e3ff0
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: c096b6185d586939b4e2da8c3ab0a60f0a6bb734
+    artifacts:
+      - name: vbnet_parser.wasm
+        sha256: cfef5c8fb40fd1fb7babce951f780fd26df413719458b00c3631910558134979
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

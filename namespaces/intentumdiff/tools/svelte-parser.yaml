@@ -1,0 +1,14 @@
+id: svelte-parser
+name: Svelte component parser
+kind: parser
+summary: Svelte component parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - svelte
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-svelte-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

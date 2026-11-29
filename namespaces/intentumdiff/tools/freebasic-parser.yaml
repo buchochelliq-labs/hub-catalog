@@ -1,0 +1,13 @@
+id: freebasic-parser
+name: FreeBASIC parser
+kind: parser
+summary: FreeBASIC parser plugin for IntentumDiff (full-parse lightweight mode)
+tier: official
+tags:
+  - freebasic
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-freebasic-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

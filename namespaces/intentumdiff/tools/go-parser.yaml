@@ -1,0 +1,14 @@
+id: go-parser
+name: Go parser
+kind: parser
+summary: Go parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - go
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-go-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

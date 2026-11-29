@@ -1,0 +1,24 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - version: 1.0.0
+    published: 2026-10-26
+    artifacts:
+      - url: https://raw.githubusercontent.com/buchochelliq-labs/rs-rich-marketplace/main/artifacts/status/status-1.0.0.richmicro
+        sha256: a22c3fec6e0c58cf29ae7d632d5e441c7c4c488201024500507a974707a2a292
+        size: 7645
+    requires:
+      micro_schema: 1
+    capabilities:
+      - kind: asset
+        name: status/error
+      - kind: asset
+        name: status/info
+      - kind: asset
+        name: status/loading
+      - kind: asset
+        name: status/success
+      - kind: asset
+        name: status/warning
+    permissions: []
+    legacy: true

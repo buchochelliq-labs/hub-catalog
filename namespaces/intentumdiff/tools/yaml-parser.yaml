@@ -1,0 +1,14 @@
+id: yaml-parser
+name: YAML parser
+kind: parser
+summary: YAML parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - yaml
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-yaml-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

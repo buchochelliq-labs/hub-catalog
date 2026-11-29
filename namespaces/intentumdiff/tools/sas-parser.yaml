@@ -1,0 +1,14 @@
+id: sas-parser
+name: SAS parser
+kind: parser
+summary: SAS parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - sas
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-sas-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

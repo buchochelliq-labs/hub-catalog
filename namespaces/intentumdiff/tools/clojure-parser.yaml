@@ -1,0 +1,14 @@
+id: clojure-parser
+name: Clojure parser
+kind: parser
+summary: Clojure parser plugin for IntentumDiff (interpret-cst mode)
+tier: official
+tags:
+  - clojure
+  - interpret-cst
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-clojure-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

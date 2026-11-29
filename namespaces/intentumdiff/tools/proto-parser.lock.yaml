@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 95485ecfd75476276f1b01ce084e775d16669e1f
+    artifacts:
+      - name: proto_parser.wasm
+        sha256: d692e7aad9a759b2d5567d7dc5eeb2c5f6bc2e54d8e61d908dfa576f04df586a
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

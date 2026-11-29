@@ -1,0 +1,14 @@
+id: qsharp-parser
+name: Q# (Microsoft Quantum) parser
+kind: parser
+summary: Q# (Microsoft Quantum) parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - qsharp
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-qsharp-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

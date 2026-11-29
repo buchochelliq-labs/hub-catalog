@@ -1,0 +1,14 @@
+id: astro-parser
+name: Astro component parser
+kind: parser
+summary: Astro component parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - astro
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-astro-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 6e059394a124f9c69a20b8a75918e16976f3160b
+    artifacts:
+      - name: sql_parser.wasm
+        sha256: 10255c582d04c55dac5bf61ab3e661fd0b0ab774002163b378baac2cda1b0a3c
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

@@ -1,0 +1,19 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - version: 1.0.0
+    published: 2026-10-26
+    source:
+      type: git
+      ref: d26de521746b47baa479b0f7c902f2ed8909b580
+    artifacts:
+      - url: https://github.com/buchochelliq-labs/rs-rich-marketplace/releases/download/mono-v1.0.0/mono-1.0.0.ini
+        sha256: 9d091abab2a6b91a8c97d885f96b9c47fab94da6adcb1e8b1fdecac06fb1ed30
+        size: 4744
+    requires:
+      theme_format: 1
+    capabilities:
+      - kind: theme
+        name: mono
+    permissions: []
+    legacy: true

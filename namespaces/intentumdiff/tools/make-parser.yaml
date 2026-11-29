@@ -1,0 +1,13 @@
+id: make-parser
+name: Makefile parser
+kind: parser
+summary: Makefile parser plugin for IntentumDiff (tree-sitter-make grammar, full-parse mode)
+tier: official
+tags:
+  - make
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-make-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

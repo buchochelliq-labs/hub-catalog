@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 4312757d68b2001fa59b1461097967425b4e9a94
+    artifacts:
+      - name: xml_parser.wasm
+        sha256: 2bd8f26bae4f9fd0e5a4528efa6d019a128bacd60721401609f63801b10e8a8a
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

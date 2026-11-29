@@ -1,0 +1,14 @@
+id: python-parser
+name: Python parser
+kind: parser
+summary: Python parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - python
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-python-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

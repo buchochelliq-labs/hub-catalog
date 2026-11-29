@@ -1,0 +1,14 @@
+id: groovy-parser
+name: Groovy parser
+kind: parser
+summary: Groovy parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - groovy
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-groovy-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

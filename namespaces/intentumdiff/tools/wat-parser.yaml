@@ -1,0 +1,14 @@
+id: wat-parser
+name: WebAssembly Text (WAT) parser
+kind: parser
+summary: WebAssembly Text (WAT) parser plugin for IntentumDiff (interpret-cst mode)
+tier: official
+tags:
+  - wat
+  - interpret-cst
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-wat-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

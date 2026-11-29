@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: eb39ce0694994f3dfe6f125f898d23c1dee32d56
+    artifacts:
+      - name: freebasic_parser.wasm
+        sha256: 679b8326a388268989d17df3ee7a0a6a52b34aa812ac710cceff836f4bc1f178
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

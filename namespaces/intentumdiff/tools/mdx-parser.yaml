@@ -1,0 +1,14 @@
+id: mdx-parser
+name: MDX (Markdown + JSX) parser
+kind: parser
+summary: MDX (Markdown + JSX) parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - mdx
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-mdx-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

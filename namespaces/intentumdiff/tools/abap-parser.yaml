@@ -1,0 +1,14 @@
+id: abap-parser
+name: ABAP (SAP) parser
+kind: parser
+summary: ABAP (SAP) parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - abap
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-abap-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

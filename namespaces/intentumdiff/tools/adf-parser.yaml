@@ -1,0 +1,14 @@
+id: adf-parser
+name: Azure Data Factory pipeline parser
+kind: parser
+summary: Azure Data Factory pipeline parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - adf
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-adf-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

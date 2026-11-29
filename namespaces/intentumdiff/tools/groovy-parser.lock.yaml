@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 12756c11bfb6b8dc93ef338438a7ea6eccf37598
+    artifacts:
+      - name: groovy_parser.wasm
+        sha256: 952fb82f10a59d9caa598eee5043679355a9ffb83a541a91bc0a723417bc8977
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

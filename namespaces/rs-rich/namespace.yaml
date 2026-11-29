@@ -1,0 +1,20 @@
+id: rs-rich
+kind: project
+name: rs-rich
+description: Rich text and diagrams in the terminal. Plugins, micro packs and themes for `rich`.
+parent: buchochelliq-labs
+homepage: https://buchochelliq-labs.github.io/rs-rich-cli/
+repository: https://github.com/buchochelliq-labs/rs-rich-marketplace
+review_policy: maintainers
+install: rich plugin install {id}
+kinds:
+  - id: wasm-plugin
+    label: WASM plugin
+  - id: micro-pack
+    label: Micro pack
+  - id: theme
+    label: Theme
+  - id: crate
+    label: Rust crate
+    install: cargo add rs-rich-{id}
+verified: true

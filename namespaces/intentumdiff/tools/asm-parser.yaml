@@ -1,0 +1,14 @@
+id: asm-parser
+name: Assembly parser
+kind: parser
+summary: Assembly parser plugin for IntentumDiff (interpret-cst mode)
+tier: official
+tags:
+  - asm
+  - interpret-cst
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-asm-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

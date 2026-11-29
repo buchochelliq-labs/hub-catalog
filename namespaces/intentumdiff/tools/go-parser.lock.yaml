@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: b7564c6ee82b997de2fe17d1ac77ec03550ea3fd
+    artifacts:
+      - name: go_parser.wasm
+        sha256: 4b60216e2b6b58c7ca894fda6b724bce57eb6056959510d9996e18541116a285
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

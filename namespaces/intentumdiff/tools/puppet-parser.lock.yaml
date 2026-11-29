@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 468a7c636a8f709e5d612949af4e81479e6bd97a
+    artifacts:
+      - name: puppet_parser.wasm
+        sha256: 378e7c4e2abce858bed1bfd4fb08027559d5438d834a478f2d9c2c21c2066945
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

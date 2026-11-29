@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 0e5ee499b977948c3b6a0064d16fd1ad686e206a
+    artifacts:
+      - name: gitignore_parser.wasm
+        sha256: 84eb61b957f15078c2605a3a562e48245e3afe395920fc5a65887c3a670cf4e1
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

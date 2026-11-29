@@ -1,0 +1,14 @@
+id: haskell-parser
+name: Haskell parser
+kind: parser
+summary: Haskell parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - haskell
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-haskell-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

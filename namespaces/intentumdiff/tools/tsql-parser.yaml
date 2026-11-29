@@ -1,0 +1,14 @@
+id: tsql-parser
+name: T-SQL (Microsoft SQL Server) parser
+kind: parser
+summary: T-SQL (Microsoft SQL Server) parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - tsql
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-tsql-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: e0dcb684aa74f8faba2adf7419af7d181597037d
+    artifacts:
+      - name: cpp_parser.wasm
+        sha256: a7e956d8c56212ebc6980d3ad6668a10f37ee9b6a0d332589d155330dcc8ab68
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

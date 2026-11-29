@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: c3994ce01eb62bdbc7eb7cf99fdafe8ae2126559
+    artifacts:
+      - name: js_ts_parser.wasm
+        sha256: 9a60003b5ac5fdef7170648ccc97edc94ed7d6fb8473c3f76e4e74769958aa1e
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

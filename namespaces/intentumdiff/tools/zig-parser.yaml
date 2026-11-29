@@ -1,0 +1,14 @@
+id: zig-parser
+name: Zig parser
+kind: parser
+summary: Zig parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - zig
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-zig-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

@@ -1,0 +1,14 @@
+id: dax-parser
+name: DAX / Power Query M parser
+kind: parser
+summary: DAX / Power Query M parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - dax
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-dax-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

@@ -1,0 +1,19 @@
+id: status
+name: Status micro pack
+kind: micro-pack
+summary: "Status badges: success, warning, error, info, loading"
+tier: official
+tags:
+  - micro
+  - icons
+  - status
+license: MIT
+authors:
+  - rs-rich contributors
+repository: https://github.com/buchochelliq-labs/rs-rich-cli
+homepage: https://github.com/buchochelliq-labs/rs-rich-cli/tree/main/crates/rich-micro/builtin/status
+releases:
+  repository: https://github.com/buchochelliq-labs/rs-rich-marketplace
+  tag: status-v{version}
+  assets:
+    - status-{version}.*

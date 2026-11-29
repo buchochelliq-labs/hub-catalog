@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 11e72b93a39bfe659011160846186f4df70f3345
+    artifacts:
+      - name: ruby_parser.wasm
+        sha256: a1f251608c22e32876e0b06ac0e49d9b3a31f30c9d4ecafd3af986fbed298087
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

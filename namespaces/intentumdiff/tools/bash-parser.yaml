@@ -1,0 +1,14 @@
+id: bash-parser
+name: Bash/Shell parser
+kind: parser
+summary: Bash/Shell parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - bash
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-bash-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

@@ -1,0 +1,19 @@
+id: lumis
+name: lumis highlighter
+kind: crate
+summary: Highlights code with lumis's tree-sitter grammars, as a code highlighter for Syntax and Markdown.
+tier: official
+tags:
+  - highlighter
+  - syntax
+  - tree-sitter
+license: MIT
+authors:
+  - rs-rich contributors
+repository: https://github.com/buchochelliq-labs/rs-rich-cli
+homepage: https://docs.rs/rs-rich-lumis
+install: cargo add rs-rich-lumis
+extensions:
+  rs-rich-marketplace:
+    crate:
+      name: rs-rich-lumis

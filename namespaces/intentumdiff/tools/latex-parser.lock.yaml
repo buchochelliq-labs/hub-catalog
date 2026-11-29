@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 8f6e5cc106e2b4ac49be36b4f55b97c1b28d537c
+    artifacts:
+      - name: latex_parser.wasm
+        sha256: ebacd743c1bf29f3693d7fe8b3056d7510aae8c9de5e17e224aa08336195f1ac
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

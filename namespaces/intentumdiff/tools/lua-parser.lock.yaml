@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 20d72d7b94f0bf8e911a58bb3dde989443192c4e
+    artifacts:
+      - name: lua_parser.wasm
+        sha256: e9fab17743ef283b49218dab633242aacb1028e04570f323e0a0fbd34ca2adcb
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

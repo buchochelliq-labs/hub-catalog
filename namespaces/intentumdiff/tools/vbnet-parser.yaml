@@ -1,0 +1,14 @@
+id: vbnet-parser
+name: Visual Basic .NET parser
+kind: parser
+summary: Visual Basic .NET parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - vbnet
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-vbnet-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

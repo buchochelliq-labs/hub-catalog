@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 3272ccc662f29ba810f082770488a7f4151c8458
+    artifacts:
+      - name: clojure_parser.wasm
+        sha256: b7b9389e242e0c679a945a80a969991e40350648444bcccb6d58fbcd593ac392
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

@@ -1,0 +1,14 @@
+id: puppet-parser
+name: Puppet parser
+kind: parser
+summary: Puppet parser plugin for IntentumDiff (full-parse mode)
+tier: official
+tags:
+  - puppet
+  - full-parse
+license: MIT
+repository: https://github.com/buchochelliq-labs/intentumdiff-puppet-parser
+releases:
+  tag: v{version}
+  assets:
+    - "*.wasm"

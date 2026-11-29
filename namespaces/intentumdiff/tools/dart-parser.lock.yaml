@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: ada80502365bdacb15b898f382920c730e19806c
+    artifacts:
+      - name: dart_parser.wasm
+        sha256: ef6ab5470a9d41ee445c6cebbb012d4106ff5e3cb7100d085ee28c63d8d025ae
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true

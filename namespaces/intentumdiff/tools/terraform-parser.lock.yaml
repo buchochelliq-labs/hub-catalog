@@ -1,0 +1,14 @@
+# Written by the hub's release sync from this tool's git tags and GitHub Releases.
+# Append-only: a recorded version is never edited or removed, only yanked.
+versions:
+  - source:
+      type: git
+      ref: 4c53dfd04d06bcb7d9f7c6461092e55565b43590
+    artifacts:
+      - name: terraform_parser.wasm
+        sha256: 78b3c62d6bd701c0d67870fd280e93e72e3072ea08d559b6b7a507892858e490
+    requires:
+      abi: 1.0.0
+    capabilities:
+      - kind: parser
+    legacy: true
