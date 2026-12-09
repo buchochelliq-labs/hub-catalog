@@ -20,10 +20,12 @@ jobs:
         with: { path: base, ref: "${{ github.event.pull_request.base.sha }}" }
       - uses: actions/checkout@v4
         with:
-          repository: buchochelliq-labs/community-hub
+          repository: buchochelliq-labs/marketplace
           # Pin to a released commit of the hub's validator.
           ref: main
           path: hub
+          # marketplace is private: a fine-grained token with read access to it only
+          token: ${{ secrets.HUB_REPO_TOKEN }}
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm ci
