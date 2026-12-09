@@ -20,8 +20,6 @@ jobs:
           repository: buchochelliq-labs/marketplace
           ref: main
           path: hub
-          # marketplace is private: a fine-grained token with read access to it only
-          token: ${{ secrets.HUB_REPO_TOKEN }}
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm ci
