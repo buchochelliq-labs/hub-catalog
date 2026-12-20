@@ -1,0 +1,13 @@
+id: community-hub
+kind: project
+name: Community Hub
+description: Colour themes for the Buchochelliq Labs Community Hub, made by the community. Every theme is checksum-verified and checked for readable contrast before the hub shows it.
+parent: buchochelliq-labs
+homepage: https://github.com/buchochelliq-labs/community-hub
+repository: https://github.com/buchochelliq-labs/community-hub
+review_policy: maintainers
+kinds:
+  - id: hub-theme
+    label: Hub theme
+    description: A colour theme for the Community Hub, published as a *.hub-theme.json release file.
+    install: Open the hub's Theme studio (/themes/) and click Install, or download the .hub-theme.json file and use "Install from a file" there.
